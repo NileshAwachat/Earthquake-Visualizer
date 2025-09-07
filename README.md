@@ -1,1 +1,1 @@
-# Earthquake-Visualizer
+Edu-tech dashboaard
